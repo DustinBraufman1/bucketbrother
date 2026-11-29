@@ -77,7 +77,7 @@ h1, h2, h3, h4 {
   text-wrap: balance;
 }
 h1 { font-size: clamp(2.6rem, 6vw, 5.25rem); font-weight: 700; }
-h2 { font-size: clamp(2.1rem, 4.2vw, 3.4rem); }
+h2 { font-size: clamp(2.4rem, 5vw, 4.1rem); }
 h3 { font-size: 1.5rem; font-weight: 500; line-height: 1.15; }
 
 p { margin: 0 0 1em; text-wrap: pretty; }
@@ -113,8 +113,8 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 /* ---------- Type helpers ---------- */
 
 .eyebrow {
-  font-family: var(--font-body); font-weight: 700; font-size: .8125rem;
-  letter-spacing: .16em; text-transform: uppercase;
+  font-family: var(--font-body); font-weight: 700; font-size: 1rem;
+  letter-spacing: .22em; text-transform: uppercase;
   color: var(--orange-dark);
   margin: 0 0 1.1rem;
 }
@@ -218,11 +218,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 
 .nav-cta { display: flex; align-items: center; gap: 1.25rem; }
 
+/* Phone number as a boxed button, sized to sit beside the orange estimate button */
 .phone {
-  display: inline-flex; align-items: center; gap: .5rem;
-  font-family: var(--font-display); font-weight: 600; font-size: 1.25rem;
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; line-height: 1;
   letter-spacing: .02em; text-decoration: none; white-space: nowrap;
+  padding: .85rem 1.15rem; border: 2px solid var(--ink); border-radius: var(--radius);
+  transition: background-color .15s, color .15s, border-color .15s;
 }
+.phone:hover { background: var(--ink); color: #fff; }
 .phone svg { width: 1.05em; height: 1.05em; color: var(--orange); }
 
 .nav-toggle { display: none; }
@@ -269,7 +273,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .sub { position: static; width: 100%; min-width: 0; border: 0; box-shadow: none; padding: 0 0 .75rem; }
   .sub a { padding: .5rem 0 .5rem 1rem; }
   .nav-cta { flex-direction: column; align-items: stretch; padding-top: 1.5rem; gap: .75rem; }
-  .nav-cta .phone { justify-content: center; padding: .5rem 0; }
+  .nav-cta .phone { justify-content: center; }
 }
 
 /* ---------- Shared decorative layers ---------- */
@@ -357,11 +361,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .bg-dark { background: var(--ink); color: var(--on-dark); }
 
 .sec-head {
-  display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
   gap: 1.5rem 4rem; align-items: end;
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 .sec-head h2 { margin: 0; }
+/* On screens wider than the content column, section headings hang a little into the left margin */
+.sec-head .eyebrow, .sec-head h2, .svc__aside .eyebrow, .svc__aside h2 {
+  margin-left: calc(-1 * clamp(0px, (100vw - var(--wrap)) / 2 - 1.5rem, 3rem));
+}
 .sec-head p { margin: 0; font-size: 1.25rem; color: var(--muted); }
 .bg-dark .sec-head p { color: var(--muted-dark); }
 
@@ -648,7 +656,8 @@ tbody th { font-weight: 700; white-space: nowrap; }
 .card h2 { font-size: 1.6rem; color: #fff; }
 .card p { color: var(--muted-dark); font-size: 1.0625rem; }
 .card .btn { width: 100%; margin-bottom: .75rem; }
-.card .phone { justify-content: center; width: 100%; padding: .5rem 0; color: #fff; }
+.card .phone { width: 100%; padding-block: .95rem; color: #fff; border-color: rgba(255, 255, 255, .55); }
+.card .phone:hover { background: #fff; border-color: #fff; color: var(--ink); }
 .card--light { background: var(--paper); color: var(--text); }
 .card--light h2 { color: var(--text); font-size: 1.25rem; }
 

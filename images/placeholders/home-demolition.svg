@@ -4,8 +4,8 @@
 <g fill="none" stroke="#c25400" stroke-width="4"><path d="M43 77V43H77"/><path d="M1057 77V43H1023"/><path d="M43 773V807H77"/><path d="M1057 773V807H1023"/></g>
 <g font-family="Oswald, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
 <text x="550" y="345.2" font-size="21" letter-spacing="4.2" fill="#c25400" font-weight="600">PHOTO PLACEHOLDER</text>
-<text x="550" y="415.5" font-size="38" fill="#4d575b" font-weight="600">EXCAVATOR TAKING DOWN A</text>
-<text x="550" y="461.1" font-size="38" fill="#4d575b" font-weight="600">HOUSE</text>
+
+
 <text x="550" y="509.4" font-size="21" letter-spacing="2.1" fill="#7a8286">1100 × 850</text>
 </g>
-</svg>
+<text x="550" y="415.5" font-size="38" fill="#4d575b" font-weight="600">EXCAVATOR BREAKING OUT AN</text><text x="550" y="461.1" font-size="38" fill="#4d575b" font-weight="600">OLD CONCRETE DRIVEWAY</text></svg>
