@@ -421,7 +421,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .why p { color: var(--muted-dark); margin: 0; }
 
 .creds {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   list-style: none; padding: 0; margin: clamp(3rem, 6vw, 4.5rem) 0 0;
   border: 1px solid var(--line-dark);
 }
@@ -434,6 +434,12 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   display: block; margin-top: .2rem;
   font-family: var(--font-body); font-size: .95rem; font-weight: 400;
   letter-spacing: 0; text-transform: none; color: var(--muted-dark);
+}
+/* Below tablet width the credentials stack in one column instead of leaving an orphan box */
+@media (max-width: 860px) {
+  .creds { grid-template-columns: minmax(0, 1fr); }
+  .creds li { border-right: 0; margin-right: 0; border-bottom: 1px solid var(--line-dark); }
+  .creds li:last-of-type { border-bottom: 0; }
 }
 
 /* Recent project */
