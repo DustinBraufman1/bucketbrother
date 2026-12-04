@@ -447,6 +447,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .case__media { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
 .case__media figure { position: relative; margin: 0; }
 .case__media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.case__media figure:first-child img { object-position: center 15%; }
 .case__media figcaption {
   position: absolute; left: .75rem; top: .75rem;
   padding: .3rem .6rem; background: var(--ink); color: #fff;
